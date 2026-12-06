@@ -1,80 +1,64 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Sagar Book Centre — Ahmedabad's beloved bookshop since 1982. Explore a wide collection of books across all genres at 16 Seller Kanak Chamber, Gandhi Road." />
-  <meta name="keywords" content="bookshop ahmedabad, books gandhi road, sagar book centre, buy books ahmedabad, ncert books ahmedabad" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="author" content="Sagar Book Centre" />
-  <meta name="geo.region" content="IN-GJ" />
-  <meta name="geo.placename" content="Ahmedabad" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sagar Book Centre is an established bookshop on Gandhi Road, Ahmedabad, with NCERT, academic, fiction and reference books since 1982.">
+  <meta name="keywords" content="Sagar Book Centre, bookshop Ahmedabad, books Gandhi Road, NCERT Ahmedabad, academic books Ahmedabad">
+  <meta name="theme-color" content="#f2ede4">
 
-  <!-- Open Graph — sagarbook-card shows when link is shared on WhatsApp/social -->
-  <meta property="og:title" content="Sagar Book Centre — Ahmedabad" />
-  <meta property="og:description" content="Your neighbourhood bookshop since 1982. Find novels, classics, NCERT books and more at Gandhi Road, Ahmedabad." />
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="en_IN" />
-  <meta property="og:url" content="https://sagarbook.com" />
-  <meta property="og:image" content="https://sagarbook.com/images/new-sagarbook-card.jpg" />
-  <meta property="og:image:width" content="3987" />
-  <meta property="og:image:height" content="2324" />
-  <meta property="og:image:alt" content="Sagar Book Centre — Old &amp; New Book Seller &amp; Buyer, Gandhi Road, Ahmedabad" />
-  <meta property="og:site_name" content="Sagar Book Centre" />
+  <title>Sagar Book Centre | Ahmedabad's Bookshop Since 1982</title>
+  <link rel="canonical" href="https://sagarbook.com/">
 
-  <!-- Twitter / WhatsApp card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sagar Book Centre — Ahmedabad" />
-  <meta name="twitter:description" content="Your neighbourhood bookshop since 1982. Gandhi Road, Ahmedabad." />
-  <meta name="twitter:image" content="https://sagarbook.com/images/new-sagarbook-card.jpg" />
+  <meta property="og:title" content="Sagar Book Centre | Ahmedabad">
+  <meta property="og:description" content="Discover academic, fiction and reference books at Gandhi Road, Ahmedabad. Serving readers since 1982.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sagarbook.com/">
+  <meta property="og:image" content="https://sagarbook.com/images/new-sagarbook-card.jpg">
+  <meta property="og:image:width" content="3987">
+  <meta property="og:image:height" content="2324">
+  <meta property="og:image:alt" content="Sagar Book Centre on Gandhi Road, Ahmedabad">
+  <meta property="og:site_name" content="Sagar Book Centre">
 
-  <title>Sagar Book Centre | Gandhi Road, Ahmedabad</title>
-  <link rel="canonical" href="https://sagarbook.com" />
-  <!-- Favicon — multiple sizes so Google Search picks up the logo correctly -->
-  <link rel="icon" type="image/png" sizes="32x32"  href="images/favicon-32.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="images/logo-192.png" />
-  <link rel="apple-touch-icon" sizes="192x192" href="images/logo-192.png" />
-  <link rel="manifest" href="manifest.json" />
-  <meta name="theme-color" content="#a0621a" />
-  <!-- Preload hero image — above the fold, most important asset -->
-  <link rel="preload" as="image" href="images/front_main_shop.webp" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Cormorant+SC:wght@500;600;700&family=Fraunces:wght@500;600;700&family=Libre+Baskerville:wght@400;700&family=Lora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&family=DM+Serif+Display:ital@0;1&family=Cinzel:wght@500;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sagar Book Centre | Ahmedabad">
+  <meta name="twitter:description" content="Your neighbourhood bookshop on Gandhi Road, Ahmedabad.">
+  <meta name="twitter:image" content="https://sagarbook.com/images/new-sagarbook-card.jpg">
 
-  <!-- Schema.org LocalBusiness structured data -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/logo-192.png">
+  <link rel="apple-touch-icon" sizes="192x192" href="images/logo-192.png">
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="preload" as="image" href="images/front_main_shop.webp" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('sbc-theme');
+        document.documentElement.dataset.theme = saved === 'dark' ? 'dark' : 'light';
+      } catch (error) {
+        document.documentElement.dataset.theme = 'light';
+      }
+    }());
+  </script>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": ["BookStore", "LocalBusiness"],
-    "@id": "https://sagarbook.com/#bookstore",
+    "@type": "BookStore",
     "name": "Sagar Book Centre",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://sagarbook.com/images/logo-512.png",
-      "width": 512,
-      "height": 512
-    },
     "image": "https://sagarbook.com/images/new-sagarbook-card.jpg",
-    "url": "https://sagarbook.com",
-    "mainEntityOfPage": "https://sagarbook.com/",
+    "logo": "https://sagarbook.com/images/logo-512.png",
+    "url": "https://sagarbook.com/",
     "telephone": "+918758585259",
     "priceRange": "₹",
     "foundingDate": "1982-06-21",
-    "description": "Sagar Book Centre is a beloved bookshop in the heart of Ahmedabad, serving readers since 1982 with a wide collection of books across all genres including NCERT, academic, fiction, classics and more.",
-    "areaServed": {
-      "@type": "City",
-      "name": "Ahmedabad"
-    },
-    "knowsAbout": [
-      "NCERT books",
-      "competitive exam books",
-      "academic reference books",
-      "fiction and novels",
-      "Gujarati literature",
-      "medical textbooks"
-    ],
+    "description": "An established bookshop in Ahmedabad serving readers with academic, fiction and reference books.",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "16 Seller Kanak Chamber, Gandhi Road",
@@ -91,1138 +75,228 @@
     "hasMap": "https://maps.app.goo.gl/u5iPHUiogL23BqKf8",
     "sameAs": [
       "https://maps.app.goo.gl/u5iPHUiogL23BqKf8",
-      "https://github.com/rrak9325/sagar-book-center",
-      "https://sagarbook.com"
-    ],
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+918758585259",
-      "contactType": "customer service",
-      "availableLanguage": ["English", "Hindi", "Gujarati"]
-    }
+      "https://github.com/rrak9325/sagar-book-center"
+    ]
   }
   </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": "https://sagarbook.com/#website",
-    "url": "https://sagarbook.com/",
-    "name": "Sagar Book Centre",
-    "description": "Independent bookshop on Gandhi Road, Ahmedabad, serving readers since 1982.",
-    "inLanguage": "en-IN",
-    "publisher": {
-      "@id": "https://sagarbook.com/#bookstore"
-    }
-  }
-  </script>
-
-  <!-- Theme: apply saved preference BEFORE paint to avoid flash -->
-  <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem('sbc-theme');
-        // default is light — only switch to dark if explicitly saved
-        if (saved === 'dark') {
-          document.documentElement.setAttribute('data-theme', 'dark');
-        } else {
-          document.documentElement.setAttribute('data-theme', 'light');
-        }
-      } catch (e) {
-        document.documentElement.setAttribute('data-theme', 'light');
-      }
-    })();
-  </script>
-  <!-- GSAP + ScrollTrigger — premium animation engine -->
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
 
-  <!-- temporary deployment trigger -->
-
-  <!-- ===== NAV ===== -->
-  <nav aria-label="Main navigation">
-    <a href="#" class="nav-brand" aria-label="Sagar Book Centre home">
-      <img src="images/logo.jpg" alt="Sagar Book Centre" class="nav-logo" />
-      <span class="nav-brand-text"><span>SBC</span></span>
-    </a>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#about" class="nav-link-item">About</a></li>
-      <li><a href="#newbooks" class="nav-link-item">New Books</a></li>
-      <li><a href="#genres" class="nav-link-item">Collection</a></li>
-      <li><a href="#visit" class="nav-link-item">Visit</a></li>
-      <li><a href="tel:+918758585259" class="nav-cta">Call Us</a></li>
-    </ul>
-    <div class="nav-tools">
-      <!-- theme toggle -->
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
-        <!-- moon — shown in dark mode -->
-        <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-        </svg>
-        <!-- sun — shown in light mode -->
-        <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <circle cx="12" cy="12" r="5"/>
-          <line x1="12" y1="1" x2="12" y2="3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          <line x1="12" y1="21" x2="12" y2="23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          <line x1="1" y1="12" x2="3" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          <line x1="21" y1="12" x2="23" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-          <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-        </svg>
-      </button>
-      <!-- hamburger — only visible on mobile -->
-      <button class="nav-hamburger" id="nav-hamburger" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- mobile drawerr -->
-  <div class="nav-drawer" id="nav-drawer" aria-hidden="true">
-    <a href="#about"  class="nav-drawer-link">About</a>
-    <a href="#newbooks" class="nav-drawer-link">New Books</a>
-    <a href="#genres" class="nav-drawer-link">Collection</a>
-    <a href="#visit"  class="nav-drawer-link">Visit</a>
-    <div class="nav-drawer-actions">
-      <a href="tel:+918758585259" class="btn btn-primary" style="justify-content:center;">
-        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
-        Call Now
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Sagar Book Centre home">
+        <img src="images/logo.jpg" width="40" height="40" alt="">
+        <span>Sagar <b>Book Centre</b></span>
       </a>
-      <a href="https://wa.me/918758585259" target="_blank" rel="noopener" class="btn btn-whatsapp" style="justify-content:center;">
-        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
-        WhatsApp
-      </a>
-    </div>
-  </div>
-  <div class="nav-overlay" id="nav-overlay"></div>
 
-  <!-- ===== HERO ===== -->
-  <header class="hero" role="banner" style="background-image: url('images/front_main_shop.webp')">
-
-    <div class="hero-ambient" aria-hidden="true">
-      <span class="hero-orb hero-orb-one"></span>
-      <span class="hero-orb hero-orb-two"></span>
-      <span class="hero-orb hero-orb-three"></span>
-    </div>
-
-    <div class="hero-inner">
-      <div class="hero-eyebrow">
-        <span class="hero-eyebrow-line"></span>
-        Est. 21 June 1982 &nbsp;·&nbsp; Ahmedabad, Gujarat
-        <span class="hero-eyebrow-line"></span>
+      <div class="nav-links" id="nav-links">
+        <a href="#story">Story</a>
+        <a href="#collection">Collection</a>
+        <a href="#shelves">Shelves</a>
+        <a href="#visit">Visit</a>
       </div>
 
-      <h1 class="hero-title" aria-live="polite">
-        <span class="hero-title-main hero-title-typed" id="hero-title-typed"></span>
-      </h1>
-
-      <p class="hero-location">Gandhi Road &nbsp;·&nbsp; Ahmedabad</p>
-
-      <div class="hero-divider-wrap" aria-hidden="true">
-        <span class="hero-divider-line"></span>
-        <span class="hero-divider-dot"></span>
-        <span class="hero-divider-line"></span>
+      <div class="nav-actions">
+        <button class="theme-toggle magnetic" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Change theme">
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <a class="nav-call magnetic" href="tel:+918758585259">Call us</a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
       </div>
+    </nav>
 
-      <p class="hero-tagline">"Find your escape and get lost in a good story."</p>
-
-      <div class="hero-cta-group">
-        <a href="tel:+918758585259" class="btn btn-primary">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
-          Call the shop
-        </a>
-        <a href="https://maps.app.goo.gl/u5iPHUiogL23BqKf8" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-          Find us on Gandhi Road
-          <span aria-hidden="true">↗</span>
-        </a>
-      </div>
-
-      <p class="hero-footnote"><span>01</span> Independent bookseller <i></i> Gandhi Road, Ahmedabad</p>
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a href="#story">Story</a>
+      <a href="#collection">Collection</a>
+      <a href="#shelves">Shelves</a>
+      <a href="#visit">Visit</a>
+      <a href="tel:+918758585259">Call +91 87585 85259</a>
     </div>
-
   </header>
 
-  <!-- ===== ABOUT ===== -->
-  <section class="about" id="about" aria-labelledby="about-title">
-    <div class="container">
-      <div class="about-inner">
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-wash" aria-hidden="true"></div>
 
-        <div class="about-text reveal reveal--left">
-          <p class="section-eyebrow">Our Story</p>
-          <div class="section-rule"></div>
-          <h2 class="section-title" id="about-title">A Treasure Trove for Book Lovers</h2>
-          <p class="section-body">
-            Nestled in the heart of Ahmedabad at 16 Seller Kanak Chamber, Sagar Book Centre has been a beloved destination for readers since 1982. Walk in and immerse yourself in the scent of new pages as you browse a diverse collection spanning every genre imaginable.
-          </p>
-          <p class="section-body" style="margin-top: 1rem;">
-            Whether you're on the hunt for a thrilling novel, a timeless classic, or the latest release, our friendly staff are always on hand to help you find your next great read.
-          </p>
-          <div class="about-stats stagger">
-            <div class="stat">
-              <span class="stat-number" id="years-stat">44+</span>
-              <span class="stat-label">Years of Service</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number">1000s</span>
-              <span class="stat-label">Books in Stock</span>
-            </div>
-            <div class="stat">
-              <span class="stat-number">1982</span>
-              <span class="stat-label">Founded</span>
-            </div>
-          </div>
-        </div>
-
-        <!--
-          ADD YOUR STORE IMAGE:
-          style="background-image: url('images/store.jpg')"
-        -->
-        <div class="about-visual reveal reveal--right" style="background-image: url('images/2ndgoodimage.webp')" aria-hidden="true">
-          <span class="about-visual-fallback" style="display:none"></span>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== NEW BOOKS ===== -->
-  <section class="newbooks" id="newbooks" aria-labelledby="newbooks-title">
-    <div class="container">
-      <div class="reveal">
-        <p class="section-eyebrow">Fresh Arrivals</p>
-        <div class="section-rule"></div>
-        <h2 class="section-title" id="newbooks-title">Books We're Stocking Right Now</h2>
-        <p class="section-body">From competitive exam prep to medical references and economics — real titles, currently available at the shop.</p>
-        <div class="book-filters" role="group" aria-label="Filter books by category">
-          <button class="book-filter is-active" type="button" data-filter="all">All books</button>
-          <button class="book-filter" type="button" data-filter="exam">Exam prep</button>
-          <button class="book-filter" type="button" data-filter="reference">Reference</button>
-          <button class="book-filter" type="button" data-filter="medical">Medical</button>
+      <div class="hero-content">
+        <p class="eyebrow hero-eyebrow">Gandhi Road · Ahmedabad · Est. 1982</p>
+        <h1 id="hero-title">
+          <span class="hero-title-small">The quiet world of</span>
+          <span class="hero-title-main">Sagar <em>Book Centre</em></span>
+        </h1>
+        <p class="hero-copy">Academic texts, rare finds, new releases and old favourites — gathered under one roof for forty-four years.</p>
+        <div class="hero-actions">
+          <a class="button button-light magnetic" href="#collection">Explore the collection</a>
+          <a class="text-link magnetic" href="#visit">Plan your visit <span aria-hidden="true">↗</span></a>
         </div>
       </div>
 
-      <div class="newbooks-grid stagger">
+      <a class="hero-scroll" href="#story" aria-label="Scroll to our story">
+        <span>Discover</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
 
-        <div class="book-card" data-category="exam">
-          <div class="book-card-img">
-            <img src="books-images/20 GSET book.jpg" alt="GSET Exam Book" loading="lazy" />
-            <span class="book-card-badge">In Stock</span>
-          </div>
-          <div class="book-card-info">
-            <span class="book-card-genre">Competitive Exam</span>
-            <p class="book-card-label">GSET Preparation Guide</p>
-          </div>
+    <section class="story section" id="story" aria-labelledby="story-title">
+      <div class="section-index">01 <span></span> Our story</div>
+      <div class="story-grid">
+        <div class="story-heading reveal">
+          <p class="eyebrow">Since 21 June 1982</p>
+          <h2 id="story-title">A familiar place for curious minds.</h2>
         </div>
 
-        <div class="book-card" data-category="reference">
-          <div class="book-card-img">
-            <img src="books-images/Bharatni Bhugol (Geography of India).jpg" alt="Bharatni Bhugol — Geography of India" loading="lazy" />
-          </div>
-          <div class="book-card-info">
-            <span class="book-card-genre">Geography</span>
-            <p class="book-card-label">Bharatni Bhugol — Geography of India</p>
-          </div>
+        <div class="story-copy reveal">
+          <p>At 16 Seller Kanak Chamber, Sagar Book Centre has been helping Ahmedabad find the right book for more than four decades.</p>
+          <p>From NCERT and competitive exam guides to novels, classics and reference works, the shop is built around personal recommendations and a well-traveled collection.</p>
         </div>
 
-        <div class="book-card" data-category="medical">
-          <div class="book-card-img">
-            <img src="books-images/General anotomy BD chaurasia.jpg" alt="BD Chaurasia General Anatomy" loading="lazy" />
-            <span class="book-card-badge">Popular</span>
-          </div>
-          <div class="book-card-info">
-            <span class="book-card-genre">Medical</span>
-            <p class="book-card-label">BD Chaurasia — General Anatomy</p>
-          </div>
-        </div>
+        <figure class="story-image reveal" data-depth="0.08">
+          <img src="images/2ndgoodimage.webp" width="765" height="1020" alt="Inside Sagar Book Centre" loading="lazy">
+          <figcaption>Gandhi Road · Ahmedabad</figcaption>
+        </figure>
 
-        <div class="book-card" data-category="exam">
-          <div class="book-card-img">
-            <img src="books-images/HTAT book.jpg" alt="HTAT Exam Book" loading="lazy" />
-            <span class="book-card-badge">In Stock</span>
-          </div>
-          <div class="book-card-info">
-            <span class="book-card-genre">Competitive Exam</span>
-            <p class="book-card-label">HTAT Preparation Guide</p>
-          </div>
+        <div class="story-stats reveal" aria-label="Shop facts">
+          <div><strong id="years-stat">44+</strong><span>Years of service</span></div>
+          <div><strong>1982</strong><span>Established</span></div>
+          <div><strong>Many</strong><span>Genres and subjects</span></div>
         </div>
+      </div>
+    </section>
 
-        <div class="book-card" data-category="exam">
-          <div class="book-card-img">
-            <img src="books-images/Municipal Accountant - Khisabni Adhikari & Sub Auditor.jpg" alt="Municipal Accountant — Khisabni Adhikari" loading="lazy" />
-          </div>
-          <div class="book-card-info">
-            <span class="book-card-genre">Government Exams</span>
-            <p class="book-card-label">Municipal Accountant &amp; Sub Auditor</p>
-          </div>
+    <section class="collection section" id="collection" aria-labelledby="collection-title">
+      <div class="section-index">02 <span></span> Current stock</div>
+      <div class="collection-heading reveal">
+        <div>
+          <p class="eyebrow">Selected titles</p>
+          <h2 id="collection-title">On the shelves now.</h2>
         </div>
-
-        <div class="book-card" data-category="reference">
-          <div class="book-card-img">
-            <img src="books-images/principles of Economics 3rd Edition N. Gregory Mankiw.jpg" alt="Principles of Economics — Mankiw" loading="lazy" />
-            <span class="book-card-badge">New</span>
-          </div>
-          <div class="book-card-info">
-            <span class="book-card-genre">Economics</span>
-            <p class="book-card-label">Principles of Economics — Mankiw 3rd Ed.</p>
-          </div>
-        </div>
-
+        <p>Availability changes as books move. Call or message the shop to check a title before visiting.</p>
       </div>
 
-      <p class="newbooks-note reveal">Drop by the shop — our shelves change every week. Call us to check availability.</p>
-    </div>
-  </section>
-
-  <!-- ===== BOOK NOTE ===== -->
-  <section class="book-note" aria-labelledby="book-note-title">
-    <div class="container book-note-inner reveal">
-      <div class="book-note-mark" aria-hidden="true">SBC / 1982</div>
-      <div class="book-note-copy">
-        <p class="section-eyebrow">A small invitation</p>
-        <h2 class="section-title" id="book-note-title">Come for one book.<br><em>Leave with a stack.</em></h2>
-        <p class="section-body">There is always another shelf to discover. Tell us what you are looking for and we will help you find the right place to start.</p>
-        <a href="https://wa.me/918758585259" target="_blank" rel="noopener noreferrer" class="text-link">Ask for a recommendation <span aria-hidden="true">↗</span></a>
+      <div class="book-grid">
+        <article class="book-card reveal">
+          <div class="book-cover"><img src="books-images/20 GSET book.jpg" width="993" height="1280" alt="GSET preparation guide" loading="lazy"><span>Competitive exam</span></div>
+          <h3>GSET Preparation Guide</h3>
+        </article>
+        <article class="book-card reveal">
+          <div class="book-cover"><img src="books-images/Bharatni Bhugol (Geography of India).jpg" width="1241" height="1600" alt="Bharatni Bhugol Geography of India" loading="lazy"><span>Geography</span></div>
+          <h3>Bharatni Bhugol</h3>
+        </article>
+        <article class="book-card reveal">
+          <div class="book-cover"><img src="books-images/General anotomy BD chaurasia.jpg" width="712" height="1600" alt="General Anatomy by BD Chaurasia" loading="lazy"><span>Medical</span></div>
+          <h3>BD Chaurasia · General Anatomy</h3>
+        </article>
+        <article class="book-card reveal">
+          <div class="book-cover"><img src="books-images/HTAT book.jpg" width="1005" height="1471" alt="HTAT preparation guide" loading="lazy"><span>Competitive exam</span></div>
+          <h3>HTAT Preparation Guide</h3>
+        </article>
+        <article class="book-card reveal">
+          <div class="book-cover"><img src="books-images/Municipal Accountant - Khisabni Adhikari &amp; Sub Auditor.jpg" width="1241" height="1600" alt="Municipal Accountant and Sub Auditor guide" loading="lazy"><span>Government exams</span></div>
+          <h3>Municipal Accountant &amp; Sub Auditor</h3>
+        </article>
+        <article class="book-card reveal">
+          <div class="book-cover"><img src="books-images/principles of Economics 3rd Edition N. Gregory Mankiw.jpg" width="992" height="1165" alt="Principles of Economics by N Gregory Mankiw" loading="lazy"><span>Economics</span></div>
+          <h3>Mankiw · Principles of Economics</h3>
+        </article>
       </div>
-      <div class="book-note-shelf" aria-hidden="true">
-        <span class="book-note-floating book-note-floating--one">New Arrivals</span>
-        <span class="book-note-floating book-note-floating--two">Study Picks</span>
-        <span class="book-note-floating book-note-floating--three">Curated</span>
-        <span class="book-note-orbit book-note-orbit--outer"></span>
-        <span class="book-note-orbit book-note-orbit--inner"></span>
-        <span class="book-note-spark book-note-spark--one">✦</span>
-        <span class="book-note-spark book-note-spark--two">·</span>
-        <div class="book-note-shelf-line"></div>
-        <div class="book-note-books">
-          <img src="books-images/20 GSET book.jpg" alt="" class="book-note-book book-note-book--one" />
-          <img src="books-images/principles of Economics 3rd Edition N. Gregory Mankiw.jpg" alt="" class="book-note-book book-note-book--two" />
-          <img src="books-images/General anotomy BD chaurasia.jpg" alt="" class="book-note-book book-note-book--three" />
-          <img src="books-images/HTAT book.jpg" alt="" class="book-note-book book-note-book--four" />
-        </div>
-        <span class="book-note-shelf-label">A GOOD SHELF<br>IS NEVER FINISHED</span>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== GENRES ===== -->
-  <section class="genres" id="genres" aria-labelledby="genres-title">
-    <div class="container">
-      <div class="genres-header reveal">
-        <p class="section-eyebrow">What We Carry</p>
-        <div class="section-rule"></div>
-        <h2 class="section-title" id="genres-title">Something for Every Reader</h2>
-        <p class="section-body">Over four decades of curating stories — our shelves carry titles across every mood, mind and moment.</p>
-      </div>
-    </div>
-
-    <!-- ── IMAGE SLIDER ── -->
-    <div class="genre-slider reveal" id="genre-slider" aria-label="Genre collection slideshow">
-
-      <!-- Progress timer bar -->
-      <div class="slider-progress" id="slider-progress" aria-hidden="true">
-        <div class="slider-progress-fill" id="slider-progress-fill"></div>
+    <section class="shelves section" id="shelves" aria-labelledby="shelves-title">
+      <div class="section-index">03 <span></span> The collection</div>
+      <div class="shelves-heading reveal">
+        <p class="eyebrow">Subjects for every season</p>
+        <h2 id="shelves-title">Follow a subject. Find a story.</h2>
       </div>
 
-      <!-- Slides — NCERT/Academic first (priority) -->
-      <div class="slider-track" id="slider-track">
-
-        <div class="slide" aria-hidden="false">
-          <div class="slide-img" style="background-image:url('images/booksimg4.webp')"></div>
-          <div class="slide-overlay"></div>
-          <div class="slide-content">
-            <span class="slide-eyebrow">Priority Collection</span>
-            <h3 class="slide-title">Academic &amp; NCERT</h3>
-            <p class="slide-desc">NCERT textbooks, competitive exam guides, reference books and more — stocked fresh every season for students across all boards.</p>
-          </div>
+      <div class="slider reveal" id="collection-slider" aria-roledescription="carousel" aria-label="Book categories">
+        <div class="slider-track" id="slider-track">
+          <article class="slide" aria-label="1 of 6">
+            <img src="images/booksimg4.webp" width="471" height="1020" alt="Academic and NCERT books" loading="lazy">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><span>01</span><h3>Academic &amp; NCERT</h3><p>Textbooks, notes and references for study and exams.</p></div>
+          </article>
+          <article class="slide" aria-label="2 of 6">
+            <img src="images/shelf1.webp" width="471" height="1020" alt="Books arranged on shop shelves" loading="lazy">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><span>02</span><h3>Fiction &amp; Classics</h3><p>Novels and timeless works for long afternoons.</p></div>
+          </article>
+          <article class="slide" aria-label="3 of 6">
+            <img src="images/booksimg2.jpg" width="1360" height="588" alt="New books and releases" loading="lazy">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><span>03</span><h3>New Releases</h3><p>Current titles and authors arriving in the shop.</p></div>
+          </article>
+          <article class="slide" aria-label="4 of 6">
+            <img src="images/booksimg3.webp" width="1360" height="588" alt="Business and self-development books" loading="lazy">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><span>04</span><h3>Business &amp; Self-growth</h3><p>Finance, productivity and personal development.</p></div>
+          </article>
+          <article class="slide" aria-label="5 of 6">
+            <img src="images/side_image.webp" width="471" height="1020" alt="Children's books" loading="lazy">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><span>05</span><h3>Children &amp; Young Readers</h3><p>Picture books, activity titles and early readers.</p></div>
+          </article>
+          <article class="slide" aria-label="6 of 6">
+            <img src="images/front_main_shop.webp" width="1360" height="628" alt="Sagar Book Centre storefront" loading="lazy">
+            <div class="slide-shade"></div>
+            <div class="slide-copy"><span>06</span><h3>History &amp; Spirituality</h3><p>Thoughtful reading across people, places and belief.</p></div>
+          </article>
         </div>
-
-        <div class="slide" aria-hidden="true">
-          <div class="slide-img" data-bg="images/shelf1.webp"></div>
-          <div class="slide-overlay"></div>
-          <div class="slide-content">
-            <span class="slide-eyebrow">Our Shelves</span>
-            <h3 class="slide-title">Fiction &amp; Novels</h3>
-            <p class="slide-desc">From literary classics to contemporary bestsellers — stories that stay with you long after the last page.</p>
-          </div>
+        <div class="slider-controls">
+          <button class="slider-arrow" id="slider-prev" type="button" aria-label="Previous category">←</button>
+          <p><span id="slider-current">01</span> / 06</p>
+          <button class="slider-arrow" id="slider-next" type="button" aria-label="Next category">→</button>
         </div>
-
-        <div class="slide" aria-hidden="true">
-          <div class="slide-img" data-bg="images/shelf2.jpg"></div>
-          <div class="slide-overlay"></div>
-          <div class="slide-content">
-            <span class="slide-eyebrow">Timeless Reads</span>
-            <h3 class="slide-title">Classics</h3>
-            <p class="slide-desc">Timeless works that have shaped literature — always in stock, always essential. Dickens to Dostoevsky.</p>
-          </div>
-        </div>
-
-        <div class="slide" aria-hidden="true">
-          <div class="slide-img" data-bg="images/booksimg1.jpg"></div>
-          <div class="slide-overlay"></div>
-          <div class="slide-content">
-            <span class="slide-eyebrow">Page Turners</span>
-            <h3 class="slide-title">Mystery &amp; Thriller</h3>
-            <p class="slide-desc">Books that keep you up past midnight — our bestselling section and a crowd favourite at the shop.</p>
-          </div>
-        </div>
-
-        <div class="slide" aria-hidden="true">
-          <div class="slide-img" data-bg="images/booksimg2.jpg"></div>
-          <div class="slide-overlay"></div>
-          <div class="slide-content">
-            <span class="slide-eyebrow">Just Arrived</span>
-            <h3 class="slide-title">New Releases</h3>
-            <p class="slide-desc">We keep our shelves current. Find the latest titles from your favourite authors as soon as they drop.</p>
-          </div>
-        </div>
-
-        <div class="slide" aria-hidden="true">
-          <div class="slide-img" data-bg="images/booksimg3.webp"></div>
-          <div class="slide-overlay"></div>
-          <div class="slide-content">
-            <span class="slide-eyebrow">Grow &amp; Thrive</span>
-            <h3 class="slide-title">Self-Help &amp; Business</h3>
-            <p class="slide-desc">Personal development, productivity, finance and entrepreneurship — books that actually move the needle.</p>
-          </div>
-        </div>
-
-        <div class="slide" aria-hidden="true">
-          <div class="slide-img" data-bg="images/lowk_entrancedown_stairs.webp"></div>
-          <div class="slide-overlay"></div>
-          <div class="slide-content">
-            <span class="slide-eyebrow">Into the Unknown</span>
-            <h3 class="slide-title">Sci-Fi &amp; Fantasy</h3>
-            <p class="slide-desc">Worlds beyond imagination — from hard sci-fi to epic fantasy, we carry it all for the dreamers.</p>
-          </div>
-        </div>
-
-        <div class="slide" aria-hidden="true">
-          <div class="slide-img" data-bg="images/side_image.webp"></div>
-          <div class="slide-overlay"></div>
-          <div class="slide-content">
-            <span class="slide-eyebrow">For the Little Ones</span>
-            <h3 class="slide-title">Children's Books</h3>
-            <p class="slide-desc">Picture books, activity books and early readers — building a love for reading from the very first page.</p>
-          </div>
-        </div>
-
-        <div class="slide" aria-hidden="true">
-          <div class="slide-img" data-bg="images/2ndgoodimage.webp"></div>
-          <div class="slide-overlay"></div>
-          <div class="slide-content">
-            <span class="slide-eyebrow">Know Your World</span>
-            <h3 class="slide-title">History &amp; Biography</h3>
-            <p class="slide-desc">True stories of remarkable people and pivotal moments — because the past always has something to teach.</p>
-          </div>
-        </div>
-
-        <div class="slide" aria-hidden="true">
-          <div class="slide-img" data-bg="images/front_main_shop.webp"></div>
-          <div class="slide-overlay"></div>
-          <div class="slide-content">
-            <span class="slide-eyebrow">Spirit &amp; Soul</span>
-            <h3 class="slide-title">Religious &amp; Spiritual</h3>
-            <p class="slide-desc">A wide selection of spiritual texts, religious literature and philosophy — for seekers of all faiths.</p>
-          </div>
-        </div>
-
-      </div><!-- /slider-track -->
-
-      <!-- Dot navigation -->
-      <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Slide navigation">
-        <button class="slider-dot is-active" role="tab" aria-selected="true"  aria-label="Slide 1: Academic"></button>
-        <button class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 2: Fiction"></button>
-        <button class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 3: Classics"></button>
-        <button class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 4: Mystery"></button>
-        <button class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 5: New Releases"></button>
-        <button class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 6: Self-Help"></button>
-        <button class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 7: Sci-Fi"></button>
-        <button class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 8: Children's"></button>
-        <button class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 9: History"></button>
-        <button class="slider-dot" role="tab" aria-selected="false" aria-label="Slide 10: Spiritual"></button>
       </div>
 
-      <!-- Prev / Next arrows -->
-      <button class="slider-arrow slider-arrow--prev" id="slider-prev" aria-label="Previous slide">
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-      </button>
-      <button class="slider-arrow slider-arrow--next" id="slider-next" aria-label="Next slide">
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-      </button>
-
-    </div><!-- /genre-slider -->
-
-    <!-- Editorial index below slider -->
-    <div class="container">
-      <div class="genres-tags reveal">
-        <span class="genre-tag"><b>01</b> NCERT &amp; Academic</span>
-        <span class="genre-tag"><b>02</b> Fiction &amp; Novels</span>
-        <span class="genre-tag"><b>03</b> Mystery &amp; Thriller</span>
-        <span class="genre-tag"><b>04</b> Classics</span>
-        <span class="genre-tag"><b>05</b> Sci-Fi &amp; Fantasy</span>
-        <span class="genre-tag"><b>06</b> Self-Help</span>
-        <span class="genre-tag"><b>07</b> New Releases</span>
-        <span class="genre-tag"><b>08</b> Children's Books</span>
-        <span class="genre-tag"><b>09</b> History &amp; Biography</span>
-        <span class="genre-tag"><b>10</b> Drama &amp; Poetry</span>
-        <span class="genre-tag"><b>11</b> Business &amp; Finance</span>
-        <span class="genre-tag"><b>12</b> Religious &amp; Spiritual</span>
+      <div class="category-list reveal" aria-label="Available categories">
+        <span>Academic</span><span>Fiction</span><span>Classics</span><span>Medical</span><span>Economics</span><span>Competitive exams</span><span>Business</span><span>Children's</span><span>History</span><span>Spirituality</span>
       </div>
-    </div>
+    </section>
 
-  </section>
- <!-- son i am crine thi is just a test okayt? -->
-  <!-- ===== VISIT ===== -->
-  <section class="visit" id="visit" aria-labelledby="visit-title">
-    <div class="container">
-
-      <div class="visit-heading reveal">
-        <p class="section-eyebrow">Find Us</p>
-        <div class="section-rule"></div>
-        <h2 class="section-title" id="visit-title">Come Visit Us</h2>
-        <p class="section-body">We're easy to find on Gandhi Road. Browse the shelves in person, or message us before you make the trip.</p>
-      </div>
-
+    <section class="visit section" id="visit" aria-labelledby="visit-title">
+      <div class="section-index">04 <span></span> Find us</div>
       <div class="visit-grid">
-
-        <div class="info-block reveal reveal--left">
-
-          <!-- Address — tapping opens Maps on mobile -->
-          <a class="info-item info-item--map" href="https://maps.app.goo.gl/u5iPHUiogL23BqKf8" target="_blank" rel="noopener noreferrer">
-            <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg></span>
-            <div class="info-content">
-              <strong>Address</strong>
-              <span>16 Seller Kanak Chamber, Gandhi Road,<br>Ahmedabad, Gujarat 380001</span>
-            </div>
-          </a>
-
-          <!-- Phone — tapping opens dialer on mobile -->
-          <a class="info-item info-item--call" href="tel:+918758585259">
-            <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 3.8 9 3l2 5-2.1 1.6a14.7 14.7 0 0 0 5.5 5.5L16 13l5 2-.8 2.4A3 3 0 0 1 17.4 20C9.8 19.3 4.7 14.2 4 6.6a3 3 0 0 1 2.6-2.8Z"/></svg></span>
-            <div class="info-content">
-              <strong>Phone</strong>
-              <span>087585 85259</span>
-            </div>
-          </a>
-
-          <!-- WhatsApp — tapping opens WhatsApp on mobile -->
-          <a class="info-item info-item--chat" href="https://wa.me/918758585259" target="_blank" rel="noopener noreferrer">
-            <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.2a2.5 2.5 0 0 1-1-2V5.5Z"/></svg></span>
-            <div class="info-content">
-              <strong>WhatsApp</strong>
-              <span>+91 87585 85259</span>
-            </div>
-          </a>
-
-          <div class="info-item info-item--since" style="cursor:default;">
-            <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M8 3v4M16 3v4M4 9h16"/></svg></span>
-            <div class="info-content">
-              <strong>Established</strong>
-              <span>21 June 1982</span>
-            </div>
-          </div>
-
+        <div class="visit-heading reveal">
+          <p class="eyebrow">Gandhi Road</p>
+          <h2 id="visit-title">Come for a book.<br><em>Stay for a story.</em></h2>
+          <p>16 Seller Kanak Chamber<br>Gandhi Road, Ahmedabad 380001</p>
         </div>
 
-        <!--
-          ADD A MAP SCREENSHOT OR STORE EXTERIOR:
-          style="background-image: url('images/map.jpg')"
-          on the .map-body div below.
-        -->
-        <div class="map-card reveal reveal--right">
-          <div class="map-embed">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.974927137791!2d72.5894517!3d23.024692799999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8559ce1ccec5%3A0x47fc91639edc751f!2sSagar%20Book%20Centre!5e0!3m2!1sen!2sin!4v1786633209586!5m2!1sen!2sin"
-              width="100%"
-              height="100%"
-              style="border:0;"
-              allowfullscreen=""
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Sagar Book Centre location on Google Maps"
-            ></iframe>
-          </div>
-          <div class="map-footer">
-            <a href="https://maps.app.goo.gl/u5iPHUiogL23BqKf8"
-               target="_blank"
-               rel="noopener noreferrer"
-               aria-label="Open location in Google Maps">
-              Open in Google Maps
-            </a>
-          </div>
+        <div class="visit-details reveal">
+          <a href="tel:+918758585259"><span>Phone</span><strong>087585 85259</strong></a>
+          <a href="https://wa.me/918758585259" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><strong>+91 87585 85259</strong></a>
+          <a href="https://maps.app.goo.gl/u5iPHUiogL23BqKf8" target="_blank" rel="noopener noreferrer"><span>Directions</span><strong>Open Google Maps</strong></a>
         </div>
 
+        <div class="map-frame reveal">
+          <iframe title="Sagar Book Centre location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.974927137791!2d72.5894517!3d23.024692799999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e8559ce1ccec5%3A0x47fc91639edc751f!2sSagar%20Book%20Centre!5e0!3m2!1sen!2sin!4v1786633209586!5m2!1sen!2sin" width="100%" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
       </div>
+    </section>
+  </main>
 
-      <!-- Contact action buttons -->
-      <div class="visit-actions reveal">
-        <a href="tel:+918758585259" class="btn btn-primary">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
-          Call Us
-        </a>
-        <a href="https://wa.me/918758585259" target="_blank" rel="noopener" class="btn btn-whatsapp">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
-          WhatsApp Us
-        </a>
-        <a href="https://maps.app.goo.gl/u5iPHUiogL23BqKf8" target="_blank" rel="noopener" class="btn btn-ghost">
-          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-          Get Directions
-        </a>
-      </div>
-
+  <footer class="footer">
+    <a class="footer-brand" href="#top">
+      <img src="images/logo.jpg" width="48" height="48" alt="">
+      <span>Sagar <b>Book Centre</b></span>
+    </a>
+    <p>Serving readers in Ahmedabad since 1982.</p>
+    <div class="footer-links">
+      <a href="tel:+918758585259">Call</a>
+      <a href="https://wa.me/918758585259" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="https://maps.app.goo.gl/u5iPHUiogL23BqKf8" target="_blank" rel="noopener noreferrer">Directions</a>
     </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
-  <footer>
-    <div class="footer-inner reveal">
-      <div class="footer-brand">
-        <img src="images/logo.jpg" alt="Sagar Book Centre logo" class="footer-logo" />
-        <p class="footer-name">Sagar Book Centre</p>
-        <div class="footer-rule"></div>
-        <p class="footer-since">Serving readers in Ahmedabad since 1982</p>
-        <p class="footer-address">Gandhi Road · Ahmedabad, Gujarat 380001</p>
-      </div>
-      <div class="footer-nav">
-        <span class="footer-label">Explore</span>
-        <a href="#about">Our story</a>
-        <a href="#newbooks">Fresh arrivals</a>
-        <a href="#genres">Collections</a>
-        <a href="#visit">Visit the shop</a>
-      </div>
-      <div class="footer-connect">
-        <span class="footer-label">Talk to us</span>
-        <a href="tel:+918758585259" aria-label="Call us">
-          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
-          087585 85259
-        </a>
-        <a href="https://wa.me/918758585259" target="_blank" rel="noopener" aria-label="WhatsApp us">
-          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
-          WhatsApp
-        </a>
-      </div>
-      <p class="footer-bottom">&copy; 2026 Sagar Book Centre. All rights reserved.</p>
-    </div>
+    <p class="copyright">© <span id="year">2026</span> Sagar Book Centre</p>
   </footer>
 
-  <!-- ===== SCRIPTS ===== -->
-  <script>
-    // ── WhatsApp: mobile opens app, desktop opens web.whatsapp.com ──
-    (function () {
-      var isMobile = /Android|iPhone|iPad|iPod|Opera Mini|IEMobile|WPDesktop/i.test(navigator.userAgent);
-      var mobileUrl  = 'https://wa.me/918758585259';
-      var desktopUrl = 'https://web.whatsapp.com/send?phone=918758585259';
-      var url = isMobile ? mobileUrl : desktopUrl;
-      // update every WhatsApp link on the page
-      document.querySelectorAll('a[href*="wa.me"]').forEach(function (a) {
-        a.href = url;
-      });
-    })();
-
-    // ── Theme toggle ──
-    (function () {
-      var html   = document.documentElement;
-      var btn    = document.getElementById('theme-toggle');
-      var DARK   = 'dark';
-      var LIGHT  = 'light';
-      var KEY    = 'sbc-theme';
-
-      function getTheme() {
-        return html.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-      }
-
-      function setTheme(theme) {
-        html.setAttribute('data-theme', theme);
-        try { localStorage.setItem(KEY, theme); } catch (e) {}
-        btn.setAttribute('aria-label', theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
-      }
-
-      var savedTheme = null;
-      try { savedTheme = localStorage.getItem(KEY); } catch (e) {}
-      if (savedTheme === DARK || savedTheme === LIGHT) {
-        setTheme(savedTheme);
-      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        setTheme(DARK);
-      } else {
-        setTheme(LIGHT);
-      }
-
-      btn.addEventListener('click', function () {
-        setTheme(getTheme() === LIGHT ? DARK : LIGHT);
-      });
-    })();
-
-    // ── Navigation changes from hero overlay to reading bar ──
-    (function () {
-      var nav = document.querySelector('nav');
-      if (!nav) return;
-      function updateNav() {
-        nav.classList.toggle('is-scrolled', window.scrollY > 48);
-      }
-      updateNav();
-      window.addEventListener('scroll', updateNav, { passive: true });
-    })();
-
-    // ── Years of service — auto-updates every year ──
-    (function () {
-      var el = document.getElementById('years-stat');
-      if (el) {
-        var years = new Date().getFullYear() - 1982;
-        el.textContent = years + '+';
-      }
-    })();
-
-    // ── Premium typewriter headline — typed once, then cycles through many luxury display fonts ──
-    (function () {
-      var el = document.getElementById('hero-title-typed');
-      if (!el) return;
-
-      var fullText = 'Sagar Book Centre';
-      var stepDelay = 90;
-      var cycleDelay = 2200;
-      var fontCycle = [
-        "'Fraunces', Georgia, serif",
-        "'Cormorant Garamond', Georgia, serif",
-        "'Playfair Display', Georgia, serif",
-        "'Libre Baskerville', Georgia, serif",
-        "'DM Serif Display', Georgia, serif",
-        "'Cinzel', Georgia, serif",
-        "'Lora', Georgia, serif",
-        "'Merriweather', Georgia, serif",
-        "'Cormorant SC', Georgia, serif",
-        "'Fraunces', Georgia, serif"
-      ];
-
-      function setPremiumFont(index) {
-        var family = fontCycle[index % fontCycle.length];
-        el.style.fontFamily = family;
-        el.style.letterSpacing = index % 2 === 0 ? '-.04em' : '-.02em';
-        el.style.transform = 'translateY(' + ((index % 2 === 0) ? 0 : 2) + 'px) scale(' + (1 + ((index % 3) * 0.008)) + ')';
-      }
-
-      var currentText = '';
-      var index = 0;
-      var loopTimer = null;
-
-      function startLoop() {
-        clearInterval(loopTimer);
-        loopTimer = setInterval(function () {
-          index = (index + 1) % fontCycle.length;
-          setPremiumFont(index);
-        }, cycleDelay);
-      }
-
-      function tick() {
-        if (index <= fullText.length) {
-          currentText = fullText.slice(0, index);
-          el.textContent = currentText;
-          index += 1;
-          setTimeout(tick, stepDelay);
-        } else {
-          setPremiumFont(0);
-          setTimeout(function () { setPremiumFont(1); }, 420);
-          setTimeout(function () { setPremiumFont(3); }, 980);
-          setTimeout(function () { setPremiumFont(5); }, 1500);
-          setTimeout(startLoop, 2100);
-        }
-      }
-
-      el.textContent = '';
-      index = 0;
-      setTimeout(tick, 250);
-    })();
-
-    // ── GSAP Animations ──
-    (function () {
-      if (typeof gsap === 'undefined') return;
-
-      gsap.registerPlugin(ScrollTrigger);
-
-      // shared ease used everywhere
-      var ease = 'power3.out';
-
-      // ── 1. HERO — staggered timeline on load ──
-      // elements start invisible in CSS (opacity:0), GSAP takes over
-      var heroTl = gsap.timeline({ delay: 0.1 });
-
-      heroTl
-        .fromTo('.hero-eyebrow',
-          { opacity: 0, y: 18 },
-          { opacity: 1, y: 0, duration: 0.8, ease: ease,
-            onComplete: function() { gsap.set('.hero-eyebrow', { pointerEvents: 'auto' }); } })
-        .fromTo('.hero-title',
-          { opacity: 0, y: 28 },
-          { opacity: 1, y: 0, duration: 0.9, ease: ease }, '-=0.5')
-        .fromTo('.hero-location',
-          { opacity: 0, y: 14 },
-          { opacity: 1, y: 0, duration: 0.7, ease: ease }, '-=0.4')
-        .fromTo('.hero-divider-wrap',
-          { opacity: 0, scaleX: 0 },
-          { opacity: 1, scaleX: 1, duration: 0.8, ease: 'expo.out', transformOrigin: 'center' }, '-=0.3')
-        .fromTo('.hero-tagline',
-          { opacity: 0, y: 14 },
-          { opacity: 1, y: 0, duration: 0.7, ease: ease }, '-=0.4')
-        .fromTo('.hero-footnote',
-          { opacity: 0, y: 12 },
-          { opacity: 1, y: 0, duration: 0.7, ease: ease }, '-=0.3');
-
-      // ── 2. NAV — subtle slide down on load ──
-      gsap.fromTo('nav',
-        { y: -64, opacity: 0 },
-        { y: 0, opacity: 1, duration: 0.7, ease: ease, delay: 0.05 });
-
-      // ── 3. SCROLL-TRIGGERED SECTIONS ──
-      // Generic fade-up for all .reveal elements
-      gsap.utils.toArray('.reveal').forEach(function (el) {
-        var dir = el.classList.contains('reveal--left') ? -40
-                : el.classList.contains('reveal--right') ? 40
-                : 0;
-        gsap.fromTo(el,
-          { opacity: 0, x: dir, y: dir === 0 ? 40 : 0 },
-          {
-            opacity: 1, x: 0, y: 0,
-            duration: 0.85,
-            ease: ease,
-            onComplete: function() { gsap.set(el, { pointerEvents: 'auto', clearProps: 'transform' }); },
-            scrollTrigger: {
-              trigger: el,
-              start: 'top 88%',
-              toggleActions: 'play none none none'
-            }
-          });
-      });
-
-      // Staggered children — .stagger containers
-      gsap.utils.toArray('.stagger').forEach(function (container) {
-        var children = container.children;
-        gsap.fromTo(children,
-          { opacity: 0, y: 32 },
-          {
-            opacity: 1, y: 0,
-            duration: 0.7,
-            ease: ease,
-            stagger: 0.1,
-            onComplete: function() { gsap.set(children, { pointerEvents: 'auto', clearProps: 'transform' }); },
-            scrollTrigger: {
-              trigger: container,
-              start: 'top 85%',
-              toggleActions: 'play none none none'
-            }
-          });
-      });
-
-      // ── 4. BOOK CARDS — stagger with slight rotation (premium feel) ──
-      gsap.fromTo('.book-card',
-        { opacity: 0, y: 50, rotateY: 8 },
-        {
-          opacity: 1, y: 0, rotateY: 0,
-          duration: 0.75,
-          ease: 'power2.out',
-          stagger: { amount: 0.5, from: 'start' },
-          onComplete: function() { gsap.set('.book-card', { pointerEvents: 'auto', clearProps: 'transform' }); },
-          scrollTrigger: {
-            trigger: '.newbooks-grid',
-            start: 'top 85%',
-            toggleActions: 'play none none none'
-          }
-        });
-
-      // ── 5. SECTION EYEBROWS — gold line draws in ──
-      gsap.utils.toArray('.section-rule').forEach(function (rule) {
-        gsap.fromTo(rule,
-          { scaleX: 0, transformOrigin: 'left center' },
-          {
-            scaleX: 1,
-            duration: 0.7,
-            ease: 'expo.out',
-            scrollTrigger: {
-              trigger: rule,
-              start: 'top 90%',
-              toggleActions: 'play none none none'
-            }
-          });
-      });
-
-      // ── 6. BOOK SHELF — interactive tilt based on cursor position or scroll progress ──
-      var shelf = document.querySelector('.book-note-shelf');
-      if (shelf) {
-        shelf.addEventListener('pointermove', function (event) {
-          var rect = shelf.getBoundingClientRect();
-          var x = (event.clientX - rect.left) / rect.width;
-          var y = (event.clientY - rect.top) / rect.height;
-          var rotateY = (x - 0.5) * 28;
-          var rotateX = (0.5 - y) * 26;
-          shelf.style.setProperty('--tilt-x', rotateX.toFixed(2) + 'deg');
-          shelf.style.setProperty('--tilt-y', rotateY.toFixed(2) + 'deg');
-          shelf.style.setProperty('--glow-x', (x * 100).toFixed(2) + '%');
-          shelf.style.setProperty('--glow-y', (y * 100).toFixed(2) + '%');
-        });
-
-        shelf.addEventListener('pointerleave', function () {
-          shelf.style.setProperty('--tilt-x', '0deg');
-          shelf.style.setProperty('--tilt-y', '0deg');
-          shelf.style.setProperty('--glow-x', '50%');
-          shelf.style.setProperty('--glow-y', '35%');
-        });
-
-        if (window.matchMedia('(pointer: coarse)').matches) {
-          gsap.to(shelf, {
-            scrollTrigger: {
-              trigger: '.book-note',
-              start: 'top 78%',
-              end: 'bottom 30%',
-              scrub: 1,
-              onUpdate: function (self) {
-                var progress = self.progress;
-                var x = 0.5 + (progress - 0.5) * 2.1;
-                var y = 0.5 + (progress - 0.5) * 1.8;
-                var rotateY = (x - 0.5) * 32;
-                var rotateX = (0.5 - y) * 28;
-                shelf.style.setProperty('--tilt-x', rotateX.toFixed(2) + 'deg');
-                shelf.style.setProperty('--tilt-y', rotateY.toFixed(2) + 'deg');
-                shelf.style.setProperty('--glow-x', (x * 100).toFixed(2) + '%');
-                shelf.style.setProperty('--glow-y', (y * 100).toFixed(2) + '%');
-              }
-            }
-          });
-        }
-      }
-
-      // ── 6. STAT NUMBERS — count up animation ──
-      gsap.utils.toArray('.stat-number').forEach(function (el) {
-        var raw   = el.textContent;
-        var isYrs = el.id === 'years-stat';
-        var num   = parseInt(raw);
-        if (isNaN(num)) return;
-        gsap.fromTo({ val: 0 },
-          { val: 0 },
-          {
-            val: num,
-            duration: 1.8,
-            ease: 'power1.out',
-            snap: { val: 1 },
-            onUpdate: function () {
-              el.textContent = Math.round(this.targets()[0].val) + (raw.includes('+') ? '+' : '');
-            },
-            scrollTrigger: {
-              trigger: el,
-              start: 'top 85%',
-              toggleActions: 'play none none none'
-            }
-          });
-      });
-
-      // ── 7. GENRE TAGS — wave stagger ──
-      gsap.fromTo('.genre-tag',
-        { opacity: 0, scale: 0.8, y: 10 },
-        {
-          opacity: 1, scale: 1, y: 0,
-          duration: 0.4,
-          ease: 'back.out(1.6)',
-          stagger: { amount: 0.6, from: 'start' },
-          onComplete: function() { gsap.set('.genre-tag', { pointerEvents: 'auto', clearProps: 'transform' }); },
-          scrollTrigger: {
-            trigger: '.genres-tags',
-            start: 'top 88%',
-            toggleActions: 'play none none none'
-          }
-        });
-
-      // ── 8. INFO ITEMS — slide in from left ──
-      gsap.fromTo('.info-item',
-        { opacity: 0, x: -24 },
-        {
-          opacity: 1, x: 0,
-          duration: 0.55,
-          ease: ease,
-          stagger: 0.12,
-          scrollTrigger: {
-            trigger: '.info-block',
-            start: 'top 85%',
-            toggleActions: 'play none none none'
-          }
-        });
-
-    })();
-
-    // ── Book discovery filters + quick enquiries ──
-    (function () {
-      var filters = document.querySelectorAll('.book-filter');
-      var cards = document.querySelectorAll('.book-card');
-      if (!filters.length || !cards.length) return;
-
-      cards.forEach(function (card) {
-        var title = card.querySelector('.book-card-label');
-        var info = card.querySelector('.book-card-info');
-        if (!title || !info) return;
-        var inquiry = document.createElement('a');
-        inquiry.className = 'book-card-action';
-        inquiry.target = '_blank';
-        inquiry.rel = 'noopener noreferrer';
-        inquiry.href = 'https://wa.me/918758585259?text=' + encodeURIComponent('Hello, is "' + title.textContent.trim() + '" available?');
-        inquiry.innerHTML = 'Ask about this book <span aria-hidden="true">↗</span>';
-        info.appendChild(inquiry);
-      });
-
-      filters.forEach(function (filter) {
-        filter.addEventListener('click', function () {
-          var selected = filter.dataset.filter;
-          filters.forEach(function (item) { item.classList.toggle('is-active', item === filter); });
-          cards.forEach(function (card) {
-            card.classList.toggle('is-filtered', selected !== 'all' && card.dataset.category !== selected);
-          });
-        });
-      });
-    })();
-
-    // ── Genre Slider ──
-    (function () {
-      var slider   = document.getElementById('genre-slider');
-      var track    = document.getElementById('slider-track');
-      var dots     = document.querySelectorAll('.slider-dot');
-      var fill     = document.getElementById('slider-progress-fill');
-      var prevBtn  = document.getElementById('slider-prev');
-      var nextBtn  = document.getElementById('slider-next');
-      var slides   = document.querySelectorAll('.slide');
-      var total    = slides.length;
-      var current  = 0;
-      var DURATION = 4000;
-      var startTime = null;
-      var rafId    = null;
-      var paused   = false;
-
-      // ── Lazy load helper ──
-      // loads the background image for a slide only when needed
-      function loadSlideImg(index) {
-        var idx = (index + total) % total;
-        var img = slides[idx].querySelector('.slide-img');
-        if (img && img.dataset.bg && !img.style.backgroundImage) {
-          img.style.backgroundImage = "url('" + img.dataset.bg + "')";
-        }
-      }
-
-      function goTo(index) {
-        slides[current].setAttribute('aria-hidden', 'true');
-        dots[current].classList.remove('is-active');
-        dots[current].setAttribute('aria-selected', 'false');
-
-        current = (index + total) % total;
-
-        // load current + preload next
-        loadSlideImg(current);
-        loadSlideImg(current + 1);
-
-        slides[current].setAttribute('aria-hidden', 'false');
-        dots[current].classList.add('is-active');
-        dots[current].setAttribute('aria-selected', 'true');
-
-        track.style.transform = 'translateX(-' + (current * 100) + '%)';
-        resetTimer();
-      }
-
-      function resetTimer() {
-        cancelAnimationFrame(rafId);
-        startTime = performance.now();
-        if (!paused) animateProgress();
-      }
-
-      function animateProgress() {
-        rafId = requestAnimationFrame(function tick(now) {
-          var elapsed = now - startTime;
-          var pct = Math.min((elapsed / DURATION) * 100, 100);
-          fill.style.width = pct + '%';
-          if (elapsed >= DURATION) {
-            goTo(current + 1);
-          } else {
-            rafId = requestAnimationFrame(tick);
-          }
-        });
-      }
-
-      slider.addEventListener('mouseenter', function () {
-        paused = true;
-        cancelAnimationFrame(rafId);
-      });
-      slider.addEventListener('mouseleave', function () {
-        paused = false;
-        startTime = performance.now() - (parseFloat(fill.style.width || 0) / 100 * DURATION);
-        animateProgress();
-      });
-
-      dots.forEach(function (dot, i) {
-        dot.textContent = String(i + 1).padStart(2, '0');
-        dot.addEventListener('click', function () { goTo(i); });
-      });
-
-      prevBtn.addEventListener('click', function () { goTo(current - 1); });
-      nextBtn.addEventListener('click', function () { goTo(current + 1); });
-
-      var touchStartX = 0;
-      slider.addEventListener('touchstart', function (e) {
-        touchStartX = e.changedTouches[0].clientX;
-      }, { passive: true });
-      slider.addEventListener('touchend', function (e) {
-        var dx = e.changedTouches[0].clientX - touchStartX;
-        if (Math.abs(dx) > 40) goTo(dx < 0 ? current + 1 : current - 1);
-      }, { passive: true });
-
-      // load first slide (already has inline bg) + preload slide 2
-      loadSlideImg(0);
-      loadSlideImg(1);
-      resetTimer();
-    })();
-    (function () {
-      var btn     = document.getElementById('nav-hamburger');
-      var drawer  = document.getElementById('nav-drawer');
-      var overlay = document.getElementById('nav-overlay');
-
-      function openMenu() {
-        drawer.classList.add('is-open');
-        overlay.classList.add('is-open');
-        btn.setAttribute('aria-expanded', 'true');
-        btn.classList.add('is-open');
-        document.body.style.overflow = 'hidden';
-      }
-
-      function closeMenu() {
-        drawer.classList.remove('is-open');
-        overlay.classList.remove('is-open');
-        btn.setAttribute('aria-expanded', 'false');
-        btn.classList.remove('is-open');
-        document.body.style.overflow = '';
-      }
-
-      btn.addEventListener('click', function () {
-        btn.getAttribute('aria-expanded') === 'true' ? closeMenu() : openMenu();
-      });
-
-      overlay.addEventListener('click', closeMenu);
-
-      drawer.querySelectorAll('a').forEach(function (a) {
-        a.addEventListener('click', closeMenu);
-      });
-    })();
-    (function () {
-      var visit = document.querySelector('.visit');
-      if (!visit || !('IntersectionObserver' in window)) return;
-
-      function activate(entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) visit.classList.add('is-visible');
-        });
-      }
-
-      var observer = new IntersectionObserver(function (entries) {
-        activate(entries);
-      }, { threshold: .22 });
-
-      observer.observe(visit);
-      activate([{ isIntersecting: visit.getBoundingClientRect().top < window.innerHeight && visit.getBoundingClientRect().bottom > 0 }]);
-    })();
-  </script>
-
+  <script type="module" src="scene.js"></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
