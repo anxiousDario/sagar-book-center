@@ -36,6 +36,20 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.m
     clearcoat: 0.2,
     clearcoatRoughness: 0.7
   });
+  var coverTexture = new THREE.TextureLoader().load(
+    'books-images/20%20GSET%20book.jpg',
+    function (texture) {
+      texture.colorSpace = THREE.SRGBColorSpace;
+      texture.anisotropy = Math.min(renderer.capabilities.getMaxAnisotropy(), 8);
+      coverMaterial.color.set(0xffffff);
+      coverMaterial.map = texture;
+      coverMaterial.needsUpdate = true;
+    },
+    undefined,
+    function (error) {
+      console.error('Unable to load the 3D book cover image.', error);
+    }
+  );
   var pagesMaterial = new THREE.MeshStandardMaterial({ color: 0xe8decb, roughness: 0.82 });
   var spineMaterial = new THREE.MeshStandardMaterial({ color: 0x4e3520, roughness: 0.6 });
   var book = new THREE.Mesh(bookGeometry, [pagesMaterial, pagesMaterial, pagesMaterial, pagesMaterial, coverMaterial, spineMaterial]);
@@ -128,6 +142,7 @@ import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.m
     window.removeEventListener('pointermove', onPointerMove);
     observer.disconnect();
     bookGeometry.dispose();
+    coverTexture.dispose();
     ringGeometry.dispose();
     particleGeometry.dispose();
     coverMaterial.dispose();
